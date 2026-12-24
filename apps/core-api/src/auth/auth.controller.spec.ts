@@ -39,7 +39,7 @@ describe('AuthController rate limiting', () => {
   })();
 
   const handlerFor = (name: string): object =>
-    AuthController.prototype[name as keyof AuthController];
+    Reflect.get(AuthController.prototype, name) as object;
 
   // A method is a route when @Get/@Post put a path on it — which also filters
   // out the private helpers sitting on the same prototype.
