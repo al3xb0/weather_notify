@@ -591,4 +591,4 @@ core-api boot log, so the running configuration is readable rather than assumed.
 
 ---
 
-Created by [Aliaksei Konyshau](https://www.al-gres.com/).
+Created by [Aliaksei Konyshau](https://dev.al-gres.com/).
